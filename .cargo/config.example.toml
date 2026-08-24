@@ -1,0 +1,7 @@
+[alias]
+b = "build"
+r = "run"
+t = "test"
+br = "b --release"
+rr = "r --release"
+tr = "t --release"
