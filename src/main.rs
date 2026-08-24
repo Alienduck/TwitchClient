@@ -1,3 +1,6 @@
+// This line avoid windows to open an empty terminal windows
+#![windows_subsystem = "windows"]
+
 use reqwest::Client;
 use serde::{Deserialize, Serialize};
 use std::time::Duration;
